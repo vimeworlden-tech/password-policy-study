@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="364" font-family="Times New Roman" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="20" font-size="14" font-weight="bold">Figure 2. Character composition of list entries</text>
+<text x="222" y="60.0" text-anchor="end">digits only</text>
+<rect x="230" y="40" width="18.3" height="14" fill="#4C72B0"/>
+<text x="252.3" y="51">5.55%</text>
+<rect x="230" y="56" width="70.7" height="14" fill="#DD8452"/>
+<text x="304.7" y="67">21.41%</text>
+<text x="222" y="102.0" text-anchor="end">lowercase only</text>
+<rect x="230" y="82" width="274.2" height="14" fill="#4C72B0"/>
+<text x="508.2" y="93">83.09%</text>
+<rect x="230" y="98" width="105.2" height="14" fill="#DD8452"/>
+<text x="339.2" y="109">31.89%</text>
+<text x="222" y="144.0" text-anchor="end">lowercase + digits</text>
+<rect x="230" y="124" width="37.0" height="14" fill="#4C72B0"/>
+<text x="271.0" y="135">11.2%</text>
+<rect x="230" y="140" width="138.8" height="14" fill="#DD8452"/>
+<text x="372.8" y="151">42.06%</text>
+<text x="222" y="186.0" text-anchor="end">other mixes (2+ classes)</text>
+<rect x="230" y="166" width="0.4" height="14" fill="#4C72B0"/>
+<text x="234.4" y="177">0.11%</text>
+<rect x="230" y="182" width="8.2" height="14" fill="#DD8452"/>
+<text x="242.2" y="193">2.48%</text>
+<text x="222" y="228.0" text-anchor="end">3-4 classes</text>
+<rect x="230" y="208" width="0.0" height="14" fill="#4C72B0"/>
+<text x="234.0" y="219">0%</text>
+<rect x="230" y="224" width="4.9" height="14" fill="#DD8452"/>
+<text x="238.9" y="235">1.48%</text>
+<text x="222" y="270.0" text-anchor="end">uppercase only</text>
+<rect x="230" y="250" width="0.0" height="14" fill="#4C72B0"/>
+<text x="234.0" y="261">0%</text>
+<rect x="230" y="266" width="1.8" height="14" fill="#DD8452"/>
+<text x="235.8" y="277">0.56%</text>
+<text x="222" y="312.0" text-anchor="end">symbols only</text>
+<rect x="230" y="292" width="0.2" height="14" fill="#4C72B0"/>
+<text x="234.2" y="303">0.05%</text>
+<rect x="230" y="308" width="0.4" height="14" fill="#DD8452"/>
+<text x="234.4" y="319">0.12%</text>
+<rect x="230" y="339" width="12" height="12" fill="#4C72B0"/>
+<text x="246" y="349">SecLists-10k</text>
+<rect x="370" y="339" width="12" height="12" fill="#DD8452"/>
+<text x="386" y="349">NCSC-100k</text>
+</svg>

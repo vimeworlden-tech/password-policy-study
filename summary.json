@@ -1,0 +1,130 @@
+{
+  "files": {
+    "SecLists-10k": {
+      "file": "10k-most-common.txt",
+      "sha256": "68782d6a4a19a4768d5f15dd66bd534e7a33055cc755411e33f16d18c50fdcce",
+      "unique_entries": 10001
+    },
+    "NCSC-100k": {
+      "file": "100k-most-used-passwords-NCSC.txt",
+      "sha256": "c2e5696882c603b76bb67a47ee970897e5a76fc4c3f5547abe3d0ca340c576e0",
+      "unique_entries": 99839
+    }
+  },
+  "lists": {
+    "SecLists-10k": {
+      "n": 10001,
+      "length_mean": 6.3,
+      "length_median": 6,
+      "length_share_lt8": 79.13,
+      "length_hist_(16=16+)": {
+        "4": 1140,
+        "5": 1173,
+        "6": 3548,
+        "7": 2053,
+        "8": 1932,
+        "9": 104,
+        "10": 30,
+        "11": 11,
+        "12": 7,
+        "13": 2,
+        "16": 1
+      },
+      "composition_pct": {
+        "lowercase only": 83.09,
+        "lowercase + digits": 11.2,
+        "digits only": 5.55,
+        "other mixes (2+ classes)": 0.11,
+        "symbols only": 0.05
+      },
+      "policy_pass_pct": {
+        "P1: length >= 8": 20.87,
+        "P2: length >= 8 and 3+ classes": 0.0,
+        "P3: length >= 12": 0.1,
+        "P4: length >= 8 and not in blocklist": 0.0
+      },
+      "pattern_pct": {
+        "keyboard / sequence": 0.77,
+        "common word": 0.97,
+        "ends with year 1950-2029": 0.69,
+        "ends with digits (letters first)": 9.06,
+        "single repeated char": 1.83
+      }
+    },
+    "NCSC-100k": {
+      "n": 99839,
+      "length_mean": 7.36,
+      "length_median": 7,
+      "length_share_lt8": 52.6,
+      "length_hist_(16=16+)": {
+        "1": 71,
+        "2": 209,
+        "3": 983,
+        "4": 2154,
+        "5": 2446,
+        "6": 28722,
+        "7": 17930,
+        "8": 27811,
+        "9": 10265,
+        "10": 7096,
+        "11": 940,
+        "12": 557,
+        "13": 204,
+        "14": 120,
+        "15": 98,
+        "16": 233
+      },
+      "composition_pct": {
+        "lowercase + digits": 42.06,
+        "lowercase only": 31.89,
+        "digits only": 21.41,
+        "other mixes (2+ classes)": 2.48,
+        "3-4 classes": 1.48,
+        "uppercase only": 0.56,
+        "symbols only": 0.12
+      },
+      "policy_pass_pct": {
+        "P1: length >= 8": 47.4,
+        "P2: length >= 8 and 3+ classes": 1.32,
+        "P3: length >= 12": 1.21,
+        "P4: length >= 8 and not in blocklist": 45.69
+      },
+      "pattern_pct": {
+        "keyboard / sequence": 2.37,
+        "common word": 2.32,
+        "ends with year 1950-2029": 8.59,
+        "ends with digits (letters first)": 38.77,
+        "single repeated char": 0.44
+      }
+    }
+  },
+  "rank_buckets_10k": [
+    {
+      "ranks": "1-100",
+      "mean_length": 6.26,
+      "pass_P1_pct": 14.0
+    },
+    {
+      "ranks": "101-1000",
+      "mean_length": 6.23,
+      "pass_P1_pct": 15.44
+    },
+    {
+      "ranks": "1001-5000",
+      "mean_length": 6.24,
+      "pass_P1_pct": 19.4
+    },
+    {
+      "ranks": "5001-10001",
+      "mean_length": 6.37,
+      "pass_P1_pct": 23.16
+    }
+  ],
+  "ncsc_P1_count": 47324,
+  "ncsc_P1_caught_by_10k_blocklist_pct": 3.61,
+  "ncsc_P1_shape_pct": {
+    "digits only": 18.39,
+    "letters only": 25.94,
+    "letters then digits": 47.74
+  }
+}
